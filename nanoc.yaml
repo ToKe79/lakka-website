@@ -70,148 +70,152 @@ data_sources:
 
 release:
   generic:
-    x86_64: https://le.builds.lakka.tv/Generic.x86_64/Lakka-Generic.x86_64-6.1.img.gz
-    i386:   https://le.builds.lakka.tv/Generic.i386/Lakka-Generic.i386-6.1.img.gz
-    x11:    https://le.builds.lakka.tv/x11.x86_64/Lakka-x11.x86_64-6.1.img.gz
-    waylnd: https://le.builds.lakka.tv/wayland.x86_64/Lakka-wayland.x86_64-6.1.img.gz
+    x86_64: https://le.builds.lakka.tv/Generic.x86_64/Lakka-Generic.x86_64-6.2.img.gz
+    i386:   https://le.builds.lakka.tv/Generic.i386/Lakka-Generic.i386-6.2.img.gz
+    x11:    https://le.builds.lakka.tv/x11.x86_64/Lakka-x11.x86_64-6.2.img.gz
+    waylnd: https://le.builds.lakka.tv/wayland.x86_64/Lakka-wayland.x86_64-6.2.img.gz
 
   allwinner:
     a64:
-      orangepi_win: https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.1-orangepi-win.img.gz
-      pine64_lts:   https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.1-pine64-lts.img.gz
-      pine64_plus:  https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.1-pine64-plus.img.gz
-      pine64:       https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.1-pine64.img.gz
+      orangepi_win: https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.2-orangepi-win.img.gz
+      pine64_lts:   https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.2-pine64-lts.img.gz
+      pine64_plus:  https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.2-pine64-plus.img.gz
+      pine64:       https://le.builds.lakka.tv/A64.aarch64/Lakka-A64.aarch64-6.2-pine64.img.gz
 
     h2plus:
-      bananapi_m2_zero: https://le.builds.lakka.tv/H2-plus.arm/Lakka-H2-plus.arm-6.1-bananapi-m2-zero.img.gz
+      bananapi_m2_zero: https://le.builds.lakka.tv/H2-plus.arm/Lakka-H2-plus.arm-6.2-bananapi-m2-zero.img.gz
 
     h3:
-      bananapi_m2p:       https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-bananapi-m2p.img.gz
-      beelink_x2:         https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-beelink-x2.img.gz
-      libretech_h3:       https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-libretech-h3.img.gz
-      nanopi_m1:          https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-nanopi-m1.img.gz
-      orangepi_2:         https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-orangepi-2.img.gz
-      orangepi_pc_plus:   https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-orangepi-pc-plus.img.gz
-      orangepi_pc:        https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-orangepi-pc.img.gz
-      orangepi_plus:      https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-orangepi-plus.img.gz
-      orangepi_plus2e:    https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-orangepi-plus2e.img.gz
-      capcom-home-arcade: https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.1-capcom-home-arcade.img.gz
+      bananapi_m2p:       https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-bananapi-m2p.img.gz
+      beelink_x2:         https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-beelink-x2.img.gz
+      capcom-home-arcade: https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-capcom-home-arcade.img.gz
+      libretech_h3:       https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-libretech-h3.img.gz
+      nanopi_m1:          https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-nanopi-m1.img.gz
+      orangepi_2:         https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-orangepi-2.img.gz
+      orangepi_pc:        https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-orangepi-pc.img.gz
+      orangepi_pc_plus:   https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-orangepi-pc-plus.img.gz
+      orangepi_plus2e:    https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-orangepi-plus2e.img.gz
+      orangepi_plus:      https://le.builds.lakka.tv/H3.arm/Lakka-H3.arm-6.2-orangepi-plus.img.gz
 
     h5:
-      orangepi_pc2: https://le.builds.lakka.tv/H5.aarch64/Lakka-H5.aarch64-6.1-orangepi-pc2.img.gz
-      tritium_h5:   https://le.builds.lakka.tv/H5.aarch64/Lakka-H5.aarch64-6.1-tritium-h5.img.gz
+      orangepi_pc2: https://le.builds.lakka.tv/H5.aarch64/Lakka-H5.aarch64-6.2-orangepi-pc2.img.gz
+      tritium_h5:   https://le.builds.lakka.tv/H5.aarch64/Lakka-H5.aarch64-6.2-tritium-h5.img.gz
 
     h6:
-      beelink_gs1:       https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-beelink-gs1.img.gz
-      orangepi_3:        https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-orangepi-3.img.gz
-      orangepi_lite2:    https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-orangepi-lite2.img.gz
-      orangepi_one_plus: https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-orangepi-one-plus.img.gz
-      pine_h64_model_b:  https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-pine-h64-model-b.img.gz
-      pine_h64:          https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-pine-h64.img.gz
-      tanix_tx6:         https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.1-tanix-tx6.img.gz
+      beelink_gs1:       https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-beelink-gs1.img.gz
+      orangepi_3:        https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-orangepi-3.img.gz
+      orangepi_3_lts:    https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-orangepi-3-lts.img.gz
+      orangepi_lite2:    https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-orangepi-lite2.img.gz
+      orangepi_one_plus: https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-orangepi-one-plus.img.gz
+      pine_h64:          https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-pine-h64.img.gz
+      pine_h64_model_b:  https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-pine-h64-model-b.img.gz
+      tanix_tx6:         https://le.builds.lakka.tv/H6.aarch64/Lakka-H6.aarch64-6.2-tanix-tx6.img.gz
 
-    # no update since Lakka 6.1
+    # legacy 5.0
     h616:
       orangepi_zero2: https://le.builds.lakka.tv/H616.aarch64/Lakka-H616.aarch64-5.0-orangepi-zero2.img.gz
 
     r40:
-      bananapi_m2u: https://le.builds.lakka.tv/R40.arm/Lakka-R40.arm-6.1-bananapi-m2u.img.gz
+      bananapi_m2u: https://le.builds.lakka.tv/R40.arm/Lakka-R40.arm-6.2-bananapi-m2u.img.gz
 
   amlgx:
-    generic:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-box.img.gz
-    khadas_vim:   https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-khadas-vim.img.gz
-    khadas_vim2:  https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-khadas-vim2.img.gz
-    khadas_vim3:  https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-khadas-vim3.img.gz
-    khadas_vim3l: https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-khadas-vim3l.img.gz
-    lafrite:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-lafrite.img.gz
-    lepotato:     https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-lepotato.img.gz
-    nanopi_k2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-nanopi-k2.img.gz
-    odroid_c2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-odroid-c2.img.gz
-    odroid_c4:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-odroid-c4.img.gz
-    odroid_hc4:   https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-odroid-hc4.img.gz
-    odroid_n2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-odroid-n2.img.gz
-    bpi_m2pro:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-bananapi-m2-pro.img.gz
-    bpi_m2s:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-bananapi-m2s.img.gz
-    bpi_m5:       https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-bananapi-m5.img.gz
-    rdx_zero2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-radxa-zero2.img.gz
-    rdx_zero:     https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-radxa-zero.img.gz
-    wtk_core2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-wetek-core2.img.gz
-    wtk_play2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-wetek-play2.img.gz
-    alta:         https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-alta.img.gz
-    solitude:     https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.1-solitude.img.gz
+    alta:         https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-alta.img.gz
+    bpi_m2pro:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-bananapi-m2-pro.img.gz
+    bpi_m2s:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-bananapi-m2s.img.gz
+    bpi_m5:       https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-bananapi-m5.img.gz
+    generic:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-box.img.gz
+    khadas_vim2:  https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-khadas-vim2.img.gz
+    khadas_vim3:  https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-khadas-vim3.img.gz
+    khadas_vim3l: https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-khadas-vim3l.img.gz
+    khadas_vim:   https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-khadas-vim.img.gz
+    lafrite:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-lafrite.img.gz
+    lepotato:     https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-lepotato.img.gz
+    nanopi_k2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-nanopi-k2.img.gz
+    odroid_c2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-odroid-c2.img.gz
+    odroid_c4:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-odroid-c4.img.gz
+    odroid_hc4:   https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-odroid-hc4.img.gz
+    odroid_n2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-odroid-n2.img.gz
+    rdx_zero2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-radxa-zero2.img.gz
+    rdx_zero:     https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-radxa-zero.img.gz
+    solitude:     https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-solitude.img.gz
+    wtk_core2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-wetek-core2.img.gz
+    wtk_play2:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-6.2-wetek-play2.img.gz
+    # legacy 5.0
     bpi_cm4io:    https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-5.0-bananapi-cm4io.img.gz
     wtk_hub:      https://le.builds.lakka.tv/AMLGX.aarch64/Lakka-AMLGX.aarch64-5.0-wetek-hub.img.gz
 
   rpi:
-    rpiz_gpicase:      https://le.builds.lakka.tv/RPiZero-GPiCase.arm/Lakka-RPiZero-GPiCase.arm-6.1.img.gz
-    rpiz2_gpicase:     https://le.builds.lakka.tv/RPiZero2-GPiCase.arm/Lakka-RPiZero2-GPiCase.arm-6.1.img.gz
-    rpiz2_gpicase2w:   https://le.builds.lakka.tv/RPiZero2-GPiCase2W.aarch64/Lakka-RPiZero2-GPiCase2W.aarch64-6.1.img.gz
-    rpi:               https://le.builds.lakka.tv/RPi.arm/Lakka-RPi.arm-6.1.img.gz
-    rpi2:              https://le.builds.lakka.tv/RPi2.arm/Lakka-RPi2.arm-6.1.img.gz
-    rpi3:              https://le.builds.lakka.tv/RPi3.aarch64/Lakka-RPi3.aarch64-6.1.img.gz
-    rpi3_composite:    https://le.builds.lakka.tv/RPi3-Composite.aarch64/Lakka-RPi3-Composite.aarch64-6.1.img.gz
-    rpi4:              https://le.builds.lakka.tv/RPi4.aarch64/Lakka-RPi4.aarch64-6.1.img.gz
-    rpi4_composite:    https://le.builds.lakka.tv/RPi4-Composite.aarch64/Lakka-RPi4-Composite.aarch64-6.1.img.gz
-    rpi5:              https://le.builds.lakka.tv/RPi5.aarch64/Lakka-RPi5.aarch64-6.1.img.gz
-    rpi5_composite:    https://le.builds.lakka.tv/RPi5-Composite.aarch64/Lakka-RPi5-Composite.aarch64-6.1.img.gz
-    rpi4_retrodreamer: https://le.builds.lakka.tv/RPi4-RetroDreamer.aarch64/Lakka-RPi4-RetroDreamer.aarch64-6.1.img.gz
-    rpi4_piboydmg:     https://le.builds.lakka.tv/RPi4-PiBoyDmg.aarch64/Lakka-RPi4-PiBoyDmg.aarch64-6.1.img.gz
-    rpi4_gpicase2:     https://le.builds.lakka.tv/RPi4-GPiCase2.aarch64/Lakka-RPi4-GPiCase2.aarch64-6.1.img.gz
+    rpiz_gpicase:      https://le.builds.lakka.tv/RPiZero-GPiCase.arm/Lakka-RPiZero-GPiCase.arm-6.2.img.gz
+    rpiz2_gpicase:     https://le.builds.lakka.tv/RPiZero2-GPiCase.arm/Lakka-RPiZero2-GPiCase.arm-6.2.img.gz
+    rpiz2_gpicase2w:   https://le.builds.lakka.tv/RPiZero2-GPiCase2W.aarch64/Lakka-RPiZero2-GPiCase2W.aarch64-6.2.img.gz
+    rpi:               https://le.builds.lakka.tv/RPi.arm/Lakka-RPi.arm-6.2.img.gz
+    rpi2:              https://le.builds.lakka.tv/RPi2.arm/Lakka-RPi2.arm-6.2.img.gz
+    rpi3:              https://le.builds.lakka.tv/RPi3.aarch64/Lakka-RPi3.aarch64-6.2.img.gz
+    rpi3_composite:    https://le.builds.lakka.tv/RPi3-Composite.aarch64/Lakka-RPi3-Composite.aarch64-6.2.img.gz
+    rpi4:              https://le.builds.lakka.tv/RPi4.aarch64/Lakka-RPi4.aarch64-6.2.img.gz
+    rpi4_composite:    https://le.builds.lakka.tv/RPi4-Composite.aarch64/Lakka-RPi4-Composite.aarch64-6.2.img.gz
+    rpi5:              https://le.builds.lakka.tv/RPi5.aarch64/Lakka-RPi5.aarch64-6.2.img.gz
+    rpi5_composite:    https://le.builds.lakka.tv/RPi5-Composite.aarch64/Lakka-RPi5-Composite.aarch64-6.2.img.gz
+    rpi4_retrodreamer: https://le.builds.lakka.tv/RPi4-RetroDreamer.aarch64/Lakka-RPi4-RetroDreamer.aarch64-6.2.img.gz
+    rpi4_piboydmg:     https://le.builds.lakka.tv/RPi4-PiBoyDmg.aarch64/Lakka-RPi4-PiBoyDmg.aarch64-6.2.img.gz
+    rpi4_gpicase2:     https://le.builds.lakka.tv/RPi4-GPiCase2.aarch64/Lakka-RPi4-GPiCase2.aarch64-6.2.img.gz
 
   nxp:
     imx6:
-      cubox:     https://le.builds.lakka.tv/iMX6.arm/Lakka-iMX6.arm-6.1-cubox.img.gz
-      udoo:      https://le.builds.lakka.tv/iMX6.arm/Lakka-iMX6.arm-6.1-udoo.img.gz
-      wandboard: https://le.builds.lakka.tv/iMX6.arm/Lakka-iMX6.arm-6.1-wandboard.img.gz
+      cubox:     https://le.builds.lakka.tv/iMX6.arm/Lakka-iMX6.arm-6.2-cubox.img.gz
+      udoo:      https://le.builds.lakka.tv/iMX6.arm/Lakka-iMX6.arm-6.2-udoo.img.gz
+      wandboard: https://le.builds.lakka.tv/iMX6.arm/Lakka-iMX6.arm-6.2-wandboard.img.gz
 
     imx8:
-      mq_evk:   https://le.builds.lakka.tv/iMX8.aarch64/Lakka-iMX8.aarch64-6.1-mq-evk.img.gz
-      pico_mq:  https://le.builds.lakka.tv/iMX8.aarch64/Lakka-iMX8.aarch64-6.1-pico-mq.img.gz
-      phanbell: https://le.builds.lakka.tv/iMX8.aarch64/Lakka-iMX8.aarch64-6.1-phanbell.img.gz
+      mq_evk:   https://le.builds.lakka.tv/iMX8.aarch64/Lakka-iMX8.aarch64-6.2-mq-evk.img.gz
+      pico_mq:  https://le.builds.lakka.tv/iMX8.aarch64/Lakka-iMX8.aarch64-6.2-pico-mq.img.gz
+      phanbell: https://le.builds.lakka.tv/iMX8.aarch64/Lakka-iMX8.aarch64-6.2-phanbell.img.gz
 
   rockchip:
     rk3288:
-      miqi:   https://le.builds.lakka.tv/RK3288.arm/Lakka-RK3288.arm-6.1-miqi.img.gz
-      tinker: https://le.builds.lakka.tv/RK3288.arm/Lakka-RK3288.arm-6.1-tinker.img.gz
+      miqi:   https://le.builds.lakka.tv/RK3288.arm/Lakka-RK3288.arm-6.2-miqi.img.gz
+      tinker: https://le.builds.lakka.tv/RK3288.arm/Lakka-RK3288.arm-6.2-tinker.img.gz
 
     rk3326:
-      odroidgo2: https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-odroidgo2.img.gz
-      chi:       https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-gameforce-chi.img.gz
-      rg351p:    https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351p.img.gz
-      rg351v:    https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351v.img.gz
-      rg351mp:   https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351mp.img.gz
+      odroidgo2:    https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-odroidgo2.img.gz
+      odroidgo2v11: https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-odroidgo2v11.img.gz
+      odroidgo3:    https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-odroidgo3.img.gz
+      rg351mp:      https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-rg351mp.img.gz
+      rg351p:       https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-rg351p.img.gz
+      rg351v:       https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-rg351v.img.gz
+      # legacy 3.7.4
+      chi:          https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-gameforce-chi.img.gz
 
     rk3328:
-      a1:      https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.1-a1.img.gz
-      roc_cc:  https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.1-roc-cc.img.gz
-      rock64:  https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.1-rock64.img.gz
+      a1:      https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.2-a1.img.gz
+      roc_cc:  https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.2-roc-cc.img.gz
+      rock64:  https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.2-rock64.img.gz
 
     rk3399:
-      hugsun_x99:   https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-hugsun-x99.img.gz
-      khadas_edge:  https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-khadas-edge.img.gz
-      nanopc_t4:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-nanopc-t4.img.gz
-      nanopi_m4:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-nanopi-m4.img.gz
-      orangepi:     https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-orangepi.img.gz
-      orangepi4lts: https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-orangepi-4-lts.img.gz
-      roc_pc:       https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-roc-pc.img.gz
-      roc_pcp:      https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-roc-pc-plus.img.gz
-      rock_pi_4:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock-pi-4.img.gz
-      rock_pi_4p:   https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock-pi-4-plus.img.gz
-      rock_pi_4cp:  https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock-pi-4c-plus.img.gz
-      rock_pi_n10:  https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock-pi-n10.img.gz
-      rock960:      https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock960.img.gz
-      rockpro64:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rockpro64.img.gz
-      sapphire:     https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-sapphire.img.gz
-      rock_4c_plus: https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock-4c-plus.img.gz
-      rock_4se:     https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.1-rock-4se.img.gz
+      hugsun_x99:   https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-hugsun-x99.img.gz
+      khadas_edge:  https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-khadas-edge.img.gz
+      nanopc_t4:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-nanopc-t4.img.gz
+      nanopi_m4:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-nanopi-m4.img.gz
+      orangepi:     https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-orangepi.img.gz
+      orangepi4lts: https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-orangepi-4-lts.img.gz
+      roc_pc:       https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-roc-pc.img.gz
+      roc_pcp:      https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-roc-pc-plus.img.gz
+      rock_pi_4:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock-pi-4.img.gz
+      rock_pi_4p:   https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock-pi-4-plus.img.gz
+      rock_pi_4cp:  https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock-pi-4c-plus.img.gz
+      rock_pi_n10:  https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock-pi-n10.img.gz
+      rock960:      https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock960.img.gz
+      rockpro64:    https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rockpro64.img.gz
+      sapphire:     https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-sapphire.img.gz
+      rock_4c_plus: https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock-4c-plus.img.gz
+      rock_4se:     https://le.builds.lakka.tv/RK3399.aarch64/Lakka-RK3399.aarch64-6.2-rock-4se.img.gz
 
   switch:
-    switch:  https://le.builds.lakka.tv/Switch.aarch64/Lakka-Switch.aarch64-6.1.7z
+    switch:  https://le.builds.lakka.tv/Switch.aarch64/Lakka-Switch.aarch64-6.2.7z
 
   exynos:
-    xu3: https://le.builds.lakka.tv/Exynos.arm/Lakka-Exynos.arm-6.1-odroid-xu3.img.gz
-    xu4: https://le.builds.lakka.tv/Exynos.arm/Lakka-Exynos.arm-6.1-odroid-xu4.img.gz
-
+    xu3: https://le.builds.lakka.tv/Exynos.arm/Lakka-Exynos.arm-6.2-odroid-xu3.img.gz
+    xu4: https://le.builds.lakka.tv/Exynos.arm/Lakka-Exynos.arm-6.2-odroid-xu4.img.gz
 
 release_descriptions:
   # Generic
@@ -243,6 +247,7 @@ release_descriptions:
   # Allwinner H6
   beelink_gs1: "Beelink GS1"
   orangepi_3: "Orange Pi 3"
+  orangepi_3_lts: "Orange Pi 3 LTS"
   orangepi_lite2: "Orange Pi Lite 2"
   orangepi_one_plus: "Orange Pi One Plus"
   pine_h64_model_b: "Pine H64 (Model B)"
@@ -303,7 +308,9 @@ release_descriptions:
   miqi: "Mqmaker MiQi"
   tinker: "ASUS Tiner Board"
   # RK3326
-  odroidgo2: "Odroid Go Advance / Super"
+  odroidgo2: "Odroid Go Advance"
+  odroidgo2v11: "Odroid Go Advance Black Edition"
+  odroidgo3: "Odroid Go Super"
   chi: "Gameforce Chi"
   rg351p: "Anbernic RG351P / RG351M"
   rg351v: "Anbernic RG351V"
@@ -371,6 +378,7 @@ devel:
     amlgx: https://nightly.builds.lakka.tv/latest/AMLGX.aarch64/
   rockchip:
     rk3288: https://nightly.builds.lakka.tv/latest/RK3288.arm/
+    rk3326: https://nightly.builds.lakka.tv/latest/RK3326.aarch64/
     rk3328: https://nightly.builds.lakka.tv/latest/RK3328.aarch64/
     rk3399: https://nightly.builds.lakka.tv/latest/RK3399.aarch64/
   exynos:
@@ -408,6 +416,7 @@ devel_descriptions:
   imx8: "NXP iMX 8"
   amlgx: "Amlogic"
   rk3288: "Rockchip RK3288"
+  rk3326: "Rockchip RK3326"
   rk3328: "Rockchip RK3328"
   rk3399: "Rockchip RK3399"
   exynos: "Samsung Exynos"
