@@ -371,6 +371,7 @@ devel:
     amlgx: https://nightly.builds.lakka.tv/latest/AMLGX.aarch64/
   rockchip:
     rk3288: https://nightly.builds.lakka.tv/latest/RK3288.arm/
+    rk3326: https://nightly.builds.lakka.tv/latest/RK3326.aarch64/
     rk3328: https://nightly.builds.lakka.tv/latest/RK3328.aarch64/
     rk3399: https://nightly.builds.lakka.tv/latest/RK3399.aarch64/
   exynos:
@@ -408,6 +409,7 @@ devel_descriptions:
   imx8: "NXP iMX 8"
   amlgx: "Amlogic"
   rk3288: "Rockchip RK3288"
+  rk3326: "Rockchip RK3326"
   rk3328: "Rockchip RK3328"
   rk3399: "Rockchip RK3399"
   exynos: "Samsung Exynos"
