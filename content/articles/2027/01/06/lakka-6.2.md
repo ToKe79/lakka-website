@@ -34,6 +34,7 @@ Besides many bugfixes here are major changes since version 6.1:
  - `parallel_dc` - Sega Dreamcast / NAOMI / NAOMI 2 / Atomiswave
  - `pcee2` - Sony Playstation 2 (for x86-64 and aarch64 devices)
  - `rustation_ng` - Sony Playstation
+- Updated images for Rockchip RK3326 based handhelds (Odroid Go Advanced / Super, Anbernic RG351P / RG351M / RG351V)
 
 # Full Changelog
 
