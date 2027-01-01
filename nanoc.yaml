@@ -175,11 +175,13 @@ release:
       tinker: https://le.builds.lakka.tv/RK3288.arm/Lakka-RK3288.arm-6.2-tinker.img.gz
 
     rk3326:
-      odroidgo2: https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-odroidgo2.img.gz
-      chi:       https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-gameforce-chi.img.gz
-      rg351p:    https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351p.img.gz
-      rg351v:    https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351v.img.gz
-      rg351mp:   https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351mp.img.gz
+      odroidgo2:    https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-odroidgo2.img.gz
+      odroidgo2v11: https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-odroidgo2v11.img.gz
+      odroidgo3:    https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-odroidgo3.img.gz
+      rg351p:       https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-rg351p.img.gz
+      rg351v:       https://le.builds.lakka.tv/RK3326.aarch64/Lakka-RK3326.aarch64-6.2-rg351v.img.gz
+      rg351mp:      https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-rg351mp.img.gz
+      chi:          https://le.builds.lakka.tv/OdroidGoAdvance.arm/Lakka-OdroidGoAdvance.arm-3.7.4-gameforce-chi.img.gz
 
     rk3328:
       a1:      https://le.builds.lakka.tv/RK3328.aarch64/Lakka-RK3328.aarch64-6.2-a1.img.gz
@@ -303,7 +305,9 @@ release_descriptions:
   miqi: "Mqmaker MiQi"
   tinker: "ASUS Tiner Board"
   # RK3326
-  odroidgo2: "Odroid Go Advance / Super"
+  odroidgo2: "Odroid Go Advance (rev 1.0)"
+  odroidgo2v11: "Odroid Go Advance Black Edition (rev 1.1)"
+  odroidgo3: "Odroid Go Super"
   chi: "Gameforce Chi"
   rg351p: "Anbernic RG351P / RG351M"
   rg351v: "Anbernic RG351V"
